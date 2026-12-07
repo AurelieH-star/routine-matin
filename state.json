@@ -1,7 +1,7 @@
 {
  "version": 1,
- "dernier_scan": "2026-12-06T06:20:00Z",
- "fenetre_depuis": "2026-12-03",
+ "dernier_scan": "2026-12-07T06:25:00Z",
+ "fenetre_depuis": "2026-12-04",
  "fournisseur": "m365",
  "boite": "aurelie.hennetier@procivis.fr",
  "taches": [
@@ -1479,9 +1479,9 @@
   }
  ],
  "audio": {
-  "url": "/_blob/0f37005fe878fc3eee38c17c7a9122ce",
-  "id": "0f37005fe878fc3eee38c17c7a9122ce",
-  "jour": "2026-12-04",
-  "duree_s": 115
+  "url": "/_blob/dbfa72b1d67efb3d672b31d6d45e702f",
+  "id": "dbfa72b1d67efb3d672b31d6d45e702f",
+  "jour": "2026-12-07",
+  "duree_s": 104
  }
 }
